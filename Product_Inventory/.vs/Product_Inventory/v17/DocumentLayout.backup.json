@@ -1,0 +1,44 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lietotajs\\Desktop\\Jana\\IP2\\Product_Inventory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{396BA2AD-654C-495C-9C3A-7317F78BD9DC}|Product_Inventory\\Product_Inventory.csproj|c:\\users\\lietotajs\\desktop\\jana\\ip2\\product_inventory\\product_inventory\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{396BA2AD-654C-495C-9C3A-7317F78BD9DC}|Product_Inventory\\Product_Inventory.csproj|solutionrelative:product_inventory\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 187,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lietotajs\\Desktop\\Jana\\IP2\\Product_Inventory\\Product_Inventory\\Form1.cs",
+              "RelativeDocumentMoniker": "Product_Inventory\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lietotajs\\Desktop\\Jana\\IP2\\Product_Inventory\\Product_Inventory\\Form1.cs [Design]",
+              "RelativeToolTip": "Product_Inventory\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:49:49.701Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
